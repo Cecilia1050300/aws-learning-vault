@@ -43,9 +43,8 @@ Every project in this repository includes comprehensive architecture diagrams, s
 
 ---
 
-## 🛠️ Project Structure Template (專案目錄範例)
+## 🛠️ Project Structure 
 
-Each project folder is organized as follows to ensure absolute clarity:
 
 ```text
 📂 project-name/
